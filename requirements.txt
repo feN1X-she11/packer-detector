@@ -1,0 +1,6 @@
+# 基础检测
+pefile>=2023.2.7
+
+# ml_packer_detector.py 使用
+numpy>=1.24.0
+scikit-learn>=1.3.0

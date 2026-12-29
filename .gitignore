@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Optional trained model (may be large and is unsafe to load from untrusted sources)
+*.pkl
+ml_packer_model.pkl
+
+# Local samples and scan outputs: do not commit binaries or malware accidentally
+samples/
+sample_data/
+*.exe
+*.dll
+*.sys
+*.bin
+*.log
